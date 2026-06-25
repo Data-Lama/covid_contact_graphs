@@ -124,5 +124,4 @@ that data is not included here.
 
 Released under the **MIT License** — permissive reuse, including commercial use,
 provided the copyright and license notice are retained; the code is provided
-"as is" without warranty. A `LICENSE` file should be committed to the repository
-root to make this explicit.
+"as is" without warranty. See [LICENSE](LICENSE) for the full text.

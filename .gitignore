@@ -2,6 +2,7 @@
 env/
 nohup.out
 notes/
+.claude
 
 .vscode/
 
