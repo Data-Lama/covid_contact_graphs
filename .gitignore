@@ -1,10 +1,19 @@
 # enviorment
 env/
 nohup.out
+notes/
+
+.vscode/
+
+config.py
+
+# Positions
+positions/
 
 # Logs and progress
 progress/
 excecution_logs/
+
 
 # Configuration
 interventions/config_constants.py
