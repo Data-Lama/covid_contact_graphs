@@ -50,7 +50,7 @@ The daily build proceeds roughly as follows:
 
 | Path                                                                 | Role                                                                                                                                                                                                                                                                                                                             |
 | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [config.py](config.py)                                               | GCP project / zone / compute-instance configuration.                                                                                                                                                                                                                                                                             |
+| `config.py`                                                          | GCP project / zone / compute-instance configuration. **Not tracked** — create it from the template in [Setup](#setup).                                                                                                                                                                                                            |
 | [excecute_graph_update.py](excecute_graph_update.py)                 | **Entry point** — orchestrates the daily graph-building pipeline (integrity → depto codes → seniority → contacts → transits → edgelists → housing → sizes → paths → movement).                                                                                                                                                   |
 | [excecute_attributes_update.py](excecute_attributes_update.py)       | **Entry point** — computes all node & graph attributes.                                                                                                                                                                                                                                                                          |
 | [excecute_delete_polygon.py](excecute_delete_polygon.py)             | **Entry point** — removes all BigQuery artifacts for a given `location_id`.                                                                                                                                                                                                                                                      |
@@ -78,10 +78,20 @@ Key dependencies: `google-cloud-bigquery`, `google-api-python-client`, `pandas`,
 
 The pipeline reads and writes BigQuery, so you need a **Google Cloud project with
 BigQuery enabled** and an authenticated account
-(e.g. `gcloud auth application-default login`). The target project, zone and
-compute instance are set in [config.py](config.py). Raw device pings and all
-derived tables live in BigQuery (datasets such as `geo`, `transits`,
-`graph_attributes`, and per-location edgelist datasets).
+(e.g. `gcloud auth application-default login`). Raw device pings and all derived
+tables live in BigQuery (datasets such as `geo`, `transits`, `graph_attributes`,
+and per-location edgelist datasets).
+
+The target project, zone and compute instance are read from a `config.py` file at
+the repository root. This file is not tracked in version control — create your own
+from the template below:
+
+```python
+# config.py
+project = 'your-gcp-project-id'   # Google Cloud / BigQuery project
+zone = 'us-central1-a'            # Compute Engine zone of the pipeline instance
+instance = 'update-graphs'        # Compute Engine instance name
+```
 
 ## Running the pipeline
 
