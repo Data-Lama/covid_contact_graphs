@@ -1,3 +1,11 @@
+<p align="center"><img src="assets/banner.svg" alt="COVID-19 contact graphs from geolocated mobile-device data" width="100%"></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/status-paper%20code-000000?style=flat-square" alt="status: paper code">
+<img src="https://img.shields.io/badge/code-Python%2C%20BigQuery-000000?style=flat-square" alt="code: Python, BigQuery">
+<img src="https://img.shields.io/badge/license-MIT-000000?style=flat-square" alt="license: MIT">
+</p>
+
 # COVID-19 Contact Graphs
 
 Code for **building and analyzing contact graphs from geolocated mobile-device
@@ -10,10 +18,10 @@ intervention analyses used in the accompanying paper.
 The whole pipeline is built on **Google BigQuery**; graphs are manipulated
 in-memory with [`python-igraph`](https://igraph.org/python/).
 
-## Citation
+## Papers
 
-> 📌 _Citation pending._ The reference for the associated paper will be added
-> here once available.
+- Feged-Rivadeneira, González-Casabianca, Parra-Salazar, et al. (2022). Using Big Data and Network Theory to Inform Decision-making on COVID-19 in Bogotá. *Research Square* preprint, not peer reviewed. [doi:10.21203/rs.3.rs-2148358/v1](https://doi.org/10.21203/rs.3.rs-2148358/v1)
+- Parra-Salazar et al. The impact evaluation of the Bogotá pedestrianization pilots (contact-network centrality, difference-in-differences against control zones). Under review at the *Journal of Computational Social Science*.
 
 ## How it works
 
@@ -135,3 +143,10 @@ that data is not included here.
 Released under the **MIT License** — permissive reuse, including commercial use,
 provided the copyright and license notice are retained; the code is provided
 "as is" without warranty. See [LICENSE](LICENSE) for the full text.
+
+---
+
+Data-Lama: Felipe González-Casabianca ([@minigonche](https://github.com/minigonche)), Andrea Parra ([@ap3rg](https://github.com/ap3rg)) and Alejandro Feged-Rivadeneira ([@alejandrofeged](https://github.com/alejandrofeged)), with contributions from [@ChaosDonkey06](https://github.com/ChaosDonkey06) and [@samueltof](https://github.com/samueltof).
+
+<p><img src="https://raw.githubusercontent.com/alejandrofeged/alejandrofeged/main/assets/remolinos-banda.jpg" alt="" width="100%"></p>
+<p align="center">Part of <a href="https://github.com/Data-Lama">Data-Lama</a>, geographical intelligence pipelines.</p>
