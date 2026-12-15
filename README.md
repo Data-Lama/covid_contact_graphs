@@ -146,7 +146,7 @@ provided the copyright and license notice are retained; the code is provided
 
 ---
 
-Data-Lama is Felipe González-Casabianca ([@minigonche](https://github.com/minigonche)) and Andrea Parra ([@ap3rg](https://github.com/ap3rg)), with contributions from [@ChaosDonkey06](https://github.com/ChaosDonkey06) and [@samueltof](https://github.com/samueltof). The research projects behind this code were led by Alejandro Feged-Rivadeneira ([@alejandrofeged](https://github.com/alejandrofeged)) as principal investigator; he brought Felipe and Andrea onto them, and the three have worked together for years.
+Data-Lama is Felipe González-Casabianca ([@minigonche](https://github.com/minigonche)) and Andrea Parra ([@ap3rg](https://github.com/ap3rg)), with contributions from [@ChaosDonkey06](https://github.com/ChaosDonkey06) and [@samueltof](https://github.com/samueltof). [Alejandro Feged](https://github.com/alejandrofeged) was PI of the project.
 
 <p><img src="https://raw.githubusercontent.com/alejandrofeged/alejandrofeged/main/assets/remolinos-banda.jpg" alt="" width="100%"></p>
 <p align="center">Part of <a href="https://github.com/Data-Lama">Data-Lama</a>, geographical intelligence pipelines.</p>
